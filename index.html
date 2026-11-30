@@ -5,73 +5,62 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sprout Privacy Policy</title>
 <style>
-  :root { --bg: #fbfbfd; --text: #1b1b21; --muted: #5d5e6a; --accent: #3f43b8; --rule: #e4e4ec; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #131318; --text: #e5e4ec; --muted: #a9a9b6; --accent: #bcc2ff; --rule: #2c2c35; } }
+  :root { --bg: #fbfbfd; --text: #1b1b21; --muted: #5d5e6a; --accent: #3f43b8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #131318; --text: #e5e4ec; --muted: #a9a9b6; --accent: #bcc2ff; } }
   body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; }
-  h2 { font-size: 20px; margin: 36px 0 8px; }
-  p, li { color: var(--text); }
+  main { max-width: 660px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 6px; }
   .muted { color: var(--muted); }
   a { color: var(--accent); }
-  ul { padding-left: 22px; }
-  hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
 </style>
 </head>
 <body>
 <main>
-<h1>Sprout privacy policy</h1>
-<p class="muted">Sprout: Wake-Up Alarm Clock, for Android. Effective 30 November 2026.</p>
+<h1>Privacy policy for Sprout</h1>
+<p class="muted">Sprout: Wake-Up Alarm Clock, made by DartMode Labs. Last updated 30 Nov 2026.</p>
 
-<p>Sprout is an alarm clock. It has no accounts, no ads and no analytics of its own. Everything you do
-in Sprout stays on your phone. This page explains what the app stores, which phone features it uses
-and why, and the one place where data goes to Google.</p>
+<p>Short version: Sprout doesn't have accounts, doesn't show ads, and doesn't send your stuff to me
+or anyone else. Everything stays on your phone. The longer version is below.</p>
 
-<h2>What Sprout stores, on your phone only</h2>
-<ul>
-  <li>Your alarms and their settings (times, days, labels, challenges, tones).</li>
-  <li>Your wake-up history: when each alarm was beaten, snoozed or missed, how long it took, and the mood you picked, if you picked one.</li>
-  <li>Your plant and garden progress, and your app settings.</li>
-  <li>For Scan Quest: the barcode values and names of the items you register.</li>
-</ul>
-<p>This data is kept in the app's private storage on your device. Sprout never uploads it, and we
-(the developer) can't see it. Uninstalling the app, or clearing its data in Android settings, deletes
-it. If you use Android's built-in backup, Android may include it in your device backup. That backup
-is handled by Google under your Google account.</p>
+<h2>What gets saved</h2>
+<p>Your alarms and settings, your wake-up history (when you got up, snoozes, missed mornings, the
+mood you tapped if you tapped one), your plant and garden, and for Scan Quest the barcodes you
+registered and what you named them.</p>
+<p>All of that lives in the app's own storage on your phone. I can't see it. If you uninstall
+Sprout or clear its data, it's gone. One thing to know: if Android backup is on for your phone,
+Android may include this in your Google backup. That's handled by Google, not me.</p>
 
-<h2>Phone features Sprout uses</h2>
-<ul>
-  <li><strong>Camera</strong>: only for Scan Quest, to read a barcode on an item you chose. The barcode
-    is read on your phone by Google's ML Kit library. No photos or video are saved or sent anywhere.</li>
-  <li><strong>Physical activity</strong>: only for Sunrise Walk, to count your steps while the
-    challenge is on screen. Steps are counted on your phone and aren't stored.</li>
-  <li><strong>Notifications, alarms and reminders, full-screen alerts</strong>: to ring on time and
-    show the challenge over the lock screen.</li>
-  <li><strong>Vibration, wake lock, starting after a restart</strong>: so the alarm can ring, and ring
-    again if the phone is restarted during a wake-up.</li>
-</ul>
+<h2>Camera</h2>
+<p>Only used for Scan Quest, to read a barcode on something you picked. The barcode is read right
+on your phone using Google's ML Kit. No photos or video get saved or sent anywhere.</p>
 
-<h2>Data that reaches Google</h2>
-<ul>
-  <li><strong>Google ML Kit</strong> (barcode scanning) sends Google diagnostic information about how
-    the library performs, such as device model, Android version and performance metrics. It doesn't
-    send camera images or barcode contents. See
-    <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit's data disclosure</a>.</li>
-  <li><strong>Google Play</strong> handles Sprout Plus purchases. Sprout only learns whether your
-    subscription is active. It never sees your payment details. See
-    <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
-</ul>
-<p>Sprout doesn't sell or share your data with anyone, and doesn't use it for advertising.</p>
+<h2>Physical activity</h2>
+<p>Only used for Sunrise Walk, to count your steps while that challenge is open. Steps are counted
+on the phone and not kept afterwards.</p>
 
-<h2>Children</h2>
-<p>Sprout isn't directed at children under 13, and doesn't knowingly collect any personal information from them.</p>
+<h2>Notifications, alarms, full screen</h2>
+<p>These are just so the alarm actually rings on time and the challenge can show up over your lock
+screen. Same as any alarm clock. Sprout also needs to start after a restart so your alarms survive it.</p>
+
+<h2>Stuff that does go to Google</h2>
+<p>Google's ML Kit (the barcode reader) sends Google some diagnostic info about how it's running,
+like your phone model, Android version and performance numbers. It doesn't send camera images or
+what the barcode says. More here:
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</p>
+<p>If you buy Sprout Plus, the payment goes through Google Play. The app only finds out whether your
+subscription is active. I never see your card or payment details. Google's own policy is
+<a href="https://policies.google.com/privacy">here</a>.</p>
+<p>I don't sell or share your data, and I don't use it for ads. There's nothing to sell anyway.</p>
+
+<h2>Kids</h2>
+<p>Sprout isn't made for children under 13 and I don't knowingly collect anything from them.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+<p>If I change this policy I'll update this page and the date at the top.</p>
 
-<hr>
-<h2>Contact</h2>
-<p>Questions about privacy in Sprout: <a href="mailto:rishu605@gmail.com">rishu605@gmail.com</a></p>
+<h2>Questions?</h2>
+<p>Email me at <a href="mailto:rishu605@gmail.com">rishu605@gmail.com</a>. I'm one person, so give me a day or two.</p>
 </main>
 </body>
 </html>
